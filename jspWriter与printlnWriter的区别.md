@@ -1,0 +1,4 @@
+1.双方都继承自IOWriter
+2.都负责向页面输出
+3.都有各自的缓冲区
+4.当缓冲区满足时jspWriter将内容输出到printlnWriter中，printlnWrite将内容输出到responser中
